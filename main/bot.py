@@ -125,7 +125,7 @@ async def handle_owner_reply(update: Update, context: ContextTypes.DEFAULT_TYPE)
             # Send reply to user
             await context.bot.send_message(
                 chat_id=user_data['chat_id'],
-                text=f"📨 b</b>\n\n{update.message.text}",
+                text=f"📨 <b>Victorex Trader 📈📉</b>\n\n{update.message.text}",
                 parse_mode='HTML'
             )
             
