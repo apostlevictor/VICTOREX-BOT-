@@ -10,10 +10,10 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 # Replace with your bot token from @BotFather
-BOT_TOKEN = "YOUR_BOT_TOKEN_HERE"
+BOT_TOKEN = "7783484055:AAGRPTf1y7GLPQHGRdPFxXOB6Yd_6cSduHQ"
 
 # Replace with your Telegram user ID (you can get it from @userinfobot)
-OWNER_ID = YOUR_USER_ID_HERE
+OWNER_ID = 8367788232
 
 # Store user data and conversation states
 user_sessions = {}
@@ -23,9 +23,9 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     user = update.effective_user
     welcome_message = (
         f"Hi {user.first_name}! 👋\n\n"
-        "I'm VictorEx Bot, your personal assistant. "
-        "You can chat with me here and I'll make sure your messages reach the right person.\n\n"
-        "Just type your message and I'll deliver it right away!"
+        "I'm VictorEx I'le, am here for your aid. "
+        "You can chat with me here , and I'll help you, with anything you need , remember we trade gift cards🧧 and  crypto currency 📈📉.\n\n"
+        "Just type your message☎️!"
     )
     
     await update.message.reply_text(welcome_message)
@@ -43,7 +43,7 @@ async def help_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     """Send a message when the command /help is issued."""
     help_text = (
         "🤖 <b>VictorEx Bot Help</b>\n\n"
-        "• Just send a message to chat with the bot owner\n"
+        "• Just send a message to me , only for business deals 📶📶nn"
         "• Your messages will be forwarded privately\n"
         "• The owner will reply to you through this bot\n"
         "• Your privacy is protected - no personal info is shared\n\n"
@@ -125,7 +125,7 @@ async def handle_owner_reply(update: Update, context: ContextTypes.DEFAULT_TYPE)
             # Send reply to user
             await context.bot.send_message(
                 chat_id=user_data['chat_id'],
-                text=f"📨 <b>Response from VictorEx:</b>\n\n{update.message.text}",
+                text=f"📨 b</b>\n\n{update.message.text}",
                 parse_mode='HTML'
             )
             
